@@ -1,0 +1,22 @@
+FREQUENTLY ASKED QUESTIONS
+
+Q: How do I cancel an order?
+A: Orders can be cancelled within 1 hour of placement. After that, the order enters processing and cannot be cancelled. Contact support immediately if you need to cancel.
+
+Q: Can I change my delivery address after placing an order?
+A: Address changes are possible only if the order has not yet been dispatched. Contact support with your order ID and new address as soon as possible.
+
+Q: What payment methods do you accept?
+A: We accept Visa, Mastercard, American Express, PayPal, and Apple Pay. All payments are processed securely via Stripe.
+
+Q: Is my payment information stored?
+A: No. We do not store card details. All payment processing is handled by Stripe, which is PCI-DSS compliant.
+
+Q: How do I apply a discount code?
+A: Enter your discount code at checkout in the promo code field. Discounts cannot be applied after an order is placed. Only one discount code can be used per order.
+
+Q: Do you offer a loyalty programme?
+A: Yes. Every purchase earns loyalty points. 100 points = $1 discount. Points expire after 12 months of account inactivity.
+
+Q: What are your customer support hours?
+A: Support is available Monday to Friday, 9 AM to 6 PM EST. Response time is within 24 hours on business days.

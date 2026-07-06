@@ -1,0 +1,5 @@
+chromadb
+ollama
+streamlit
+pdfplumber
+pillow

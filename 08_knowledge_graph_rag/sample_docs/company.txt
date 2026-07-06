@@ -1,0 +1,20 @@
+TechCorp was founded in 2015 by Sarah Chen and Marcus Reid in San Francisco.
+Sarah Chen serves as the CEO of TechCorp. Marcus Reid is the CTO.
+TechCorp is headquartered in San Francisco and has offices in New York and London.
+
+TechCorp acquired DataSync in 2021 for $50 million. DataSync is based in Austin.
+TechCorp partnered with CloudBase in 2022 to expand its cloud infrastructure.
+
+The main products of TechCorp are DataEngine, SmartSearch, and AutoPilot.
+DataEngine is built using Python and Apache Kafka.
+SmartSearch uses Elasticsearch and React.
+AutoPilot is powered by PyTorch and Kubernetes.
+
+James Patel is the Head of Engineering at TechCorp. James Patel reports to Marcus Reid.
+Emily Zhou leads the DataEngine team. Emily Zhou reports to James Patel.
+Carlos Rivera leads the SmartSearch team. Carlos Rivera reports to James Patel.
+
+TechCorp's main competitors are DataFlow Inc and StreamAI.
+DataFlow Inc is based in Seattle. StreamAI is based in Boston.
+
+TechCorp raised $120 million in Series C funding in 2023 from Sequoia Capital and Andreessen Horowitz.

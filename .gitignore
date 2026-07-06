@@ -1,0 +1,39 @@
+# Vector stores
+vectorstore/
+chroma/
+
+# Databases
+*.db
+
+# Graph
+knowledge_graph.json
+
+# BM25 corpus
+corpus.pkl
+
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Cloned repos (project 5)
+/05_github_rag/sample_repo/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

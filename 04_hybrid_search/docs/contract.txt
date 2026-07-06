@@ -1,0 +1,31 @@
+SERVICE AGREEMENT — TechCorp and Acme Solutions
+
+Section 1: Parties
+This agreement is entered into between TechCorp Ltd (hereinafter "Provider") and Acme Solutions Inc (hereinafter "Client").
+
+Section 2: Services
+The Provider agrees to deliver cloud infrastructure management services as described in Exhibit A.
+
+Section 3: Payment Terms
+3.1 The Client shall pay a monthly retainer of $12,500 USD.
+3.2 Invoices are due within 30 days of receipt.
+3.3 Late payments incur a penalty of 1.5% per month compounded.
+
+Section 4: Termination
+4.1 Either party may terminate this agreement with 60 days written notice.
+4.2 Immediate termination is permitted in cases of material breach.
+4.2(b) Material breach includes: non-payment exceeding 90 days, data misuse, or violation of confidentiality terms.
+4.3 Upon termination, all data must be returned or destroyed within 15 business days.
+
+Section 5: Confidentiality
+All information exchanged under this agreement is strictly confidential and may not be disclosed to third parties without written consent.
+
+Section 6: Liability
+The Provider's total liability shall not exceed the total fees paid in the preceding 12 months. Neither party shall be liable for indirect, consequential, or punitive damages.
+
+Section 7: Governing Law
+This agreement shall be governed by the laws of the State of Delaware, USA.
+
+Section 8: Dispute Resolution
+8.1 Disputes shall first be resolved through good-faith negotiation.
+8.2 If negotiation fails within 30 days, disputes shall be submitted to binding arbitration in Wilmington, Delaware.

@@ -1,0 +1,27 @@
+HR Policy Manual — Acme Corp
+
+VACATION POLICY
+Employees are entitled to 20 days of paid vacation per year.
+Vacation days accrue at 1.67 days per month.
+Unused vacation days can be carried over to the next year, up to a maximum of 10 days.
+To request vacation, employees must submit a request at least 2 weeks in advance via the HR portal.
+
+SICK LEAVE
+Employees receive 10 sick days per year.
+Sick days do not carry over to the next year.
+A doctor's note is required for sick leave exceeding 3 consecutive days.
+
+REMOTE WORK POLICY
+Employees may work remotely up to 3 days per week with manager approval.
+Full-time remote work requires VP-level approval and a signed remote work agreement.
+All remote employees must be available during core hours: 10am to 3pm in their local timezone.
+
+PERFORMANCE REVIEWS
+Performance reviews are conducted twice per year: in June and December.
+Employees are rated on a scale of 1-5 across four dimensions: quality, collaboration, initiative, and communication.
+A rating of 4 or above qualifies the employee for a performance bonus.
+
+RESIGNATION POLICY
+Employees must provide a minimum of 2 weeks written notice before resignation.
+Upon resignation, all company equipment must be returned within 5 business days.
+Final paychecks are issued on the next regular pay date following the last day of work.

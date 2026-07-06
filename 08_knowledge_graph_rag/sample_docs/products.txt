@@ -1,0 +1,16 @@
+DataEngine is TechCorp's flagship data processing product. It processes over 10 million events per day.
+DataEngine integrates with Apache Kafka, PostgreSQL, and Redis.
+Emily Zhou is the product lead for DataEngine. The DataEngine team includes Priya Sharma and Tom Hughes.
+
+SmartSearch is TechCorp's enterprise search product used by over 500 companies.
+SmartSearch is built on top of Elasticsearch. SmartSearch supports Python and JavaScript SDKs.
+Carlos Rivera manages the SmartSearch product. The SmartSearch team includes Aisha Malik and Leo Tanaka.
+
+AutoPilot is TechCorp's AI automation product launched in 2023.
+AutoPilot uses PyTorch for its machine learning models and Kubernetes for deployment.
+AutoPilot competes directly with StreamAI's flagship product called FlowBot.
+AutoPilot is used by companies like GlobalBank and RetailMax.
+
+GlobalBank is a financial services company based in New York.
+RetailMax is an e-commerce company based in Chicago.
+Both GlobalBank and RetailMax are TechCorp's enterprise customers.

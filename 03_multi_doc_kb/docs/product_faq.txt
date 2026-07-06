@@ -1,0 +1,22 @@
+Product FAQ — SmartHome Pro
+
+Q: What devices are compatible with SmartHome Pro?
+A: SmartHome Pro is compatible with all major smart home ecosystems including Amazon Alexa, Google Home, and Apple HomeKit. It works with over 500 device brands.
+
+Q: How do I set up SmartHome Pro for the first time?
+A: Download the SmartHome Pro app from the App Store or Google Play. Create an account, then follow the in-app setup wizard. The wizard will guide you through connecting your hub and adding devices. Setup typically takes 10-15 minutes.
+
+Q: What is the range of the SmartHome Pro hub?
+A: The hub has a Zigbee range of up to 30 meters indoors and 60 meters outdoors. For larger homes, you can add SmartHome Pro range extenders to cover up to 500 square meters.
+
+Q: Does SmartHome Pro work without internet?
+A: Yes. Core automation routines and local device control continue to work without internet. Cloud-dependent features like remote access and voice assistant integration require an internet connection.
+
+Q: What is the refund policy?
+A: SmartHome Pro offers a 30-day no-questions-asked return policy. To initiate a return, contact support@smarthomepro.com with your order number. Refunds are processed within 5-7 business days.
+
+Q: Is my data private?
+A: All local device data stays on your hub. Only usage statistics (which you can opt out of) are sent to our servers. We never sell your data to third parties. Full details are in our Privacy Policy.
+
+Q: How do I contact support?
+A: Support is available 24/7 via live chat in the app, or by email at support@smarthomepro.com. Phone support is available Monday-Friday 9am-6pm EST at 1-800-SMARTHOME.
